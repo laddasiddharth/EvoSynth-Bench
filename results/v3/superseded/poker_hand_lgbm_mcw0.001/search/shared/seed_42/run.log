@@ -1,0 +1,61 @@
+======================================================================
+ EVOSYNTH: REAL-WORLD BENCHMARK — POKER_HAND DATASET
+ Mode: Full Benchmark | Budget: 500 | Pop: 40
+ Dataset: Poker Hand, OpenML 1569 (1,025,000 samples, 10 features, 9 classes) → 10,000 stratified subsample
+======================================================================
+  [DATASET] Loading Poker Hand, OpenML 1569 (1,025,000 samples, 10 features, 9 classes)...
+  [DATASET] Search rows: 10,000 (stratified; the 20,000 test rows are held out), 10 features, 8 classes, metric: accuracy
+  [DATASET] Class distribution: {np.int64(0): np.int64(5011), np.int64(1): np.int64(4226), np.int64(2): np.int64(476), np.int64(3): np.int64(211), np.int64(4): np.int64(39), np.int64(5): np.int64(20), np.int64(6): np.int64(14), np.int64(7): np.int64(3)}
+================================================================================
+================ EVOSYNTH SHARED POPULATION (N=40, budget 500) ================
+================================================================================
+
+================================================================================
+====================== STEP 1: INITIAL POPULATION (N=40) ======================
+================================================================================
+    Evaluated 16/40 (best so far: 92.72%)
+    Evaluated 32/40 (best so far: 92.86%)
+    Evaluated 40/40 (best so far: 92.86%)
+  [OK] Full population evaluated. Best: 92.86% | Budget: 40/500
+
+   Gen    GA  PSO   DE  CMA      Best       Budget
+     1    10   10   10   10    93.03%    80/500 <-- NEW BEST
+     2     8   12    9   11    93.40%   120/500 <-- NEW BEST
+     3    10   13    8    9    94.06%   160/500 <-- NEW BEST
+     4    12   13    7    8    94.09%   200/500 <-- NEW BEST
+     5    12   12    8    8    94.09%   240/500
+     6    13   13    7    7    94.10%   280/500 <-- NEW BEST
+     7    13   12    7    8    94.10%   320/500
+     8    13   12    7    8    94.28%   360/500 <-- NEW BEST
+     9    13   11    9    7    94.28%   400/500
+    10    13   12    8    7    94.36%   440/500 <-- NEW BEST
+    11    14    9    7   10    94.38%   480/500 <-- NEW BEST
+    12     7    4    4    5    94.38%   500/500
+
+  [SHARED] 12 generations in 557.4s; best 94.3800% by S_CMAES
+
+  [CONFIRM] Re-scoring the top 5 distinct configurations with 5-fold CV (not counted in the budget)...
+    #1  search  94.38%  ->  confirmed  97.37%  (LightGBM, fe=interactions, by S_CMAES)
+    #2  search  94.36%  ->  confirmed  97.35%  (LightGBM, fe=interactions, by S_GA)
+    #3  search  94.33%  ->  confirmed  97.47%  (LightGBM, fe=interactions, by S_GA)
+    #4  search  94.33%  ->  confirmed  97.41%  (LightGBM, fe=interactions, by S_CMAES)
+    #5  search  94.31%  ->  confirmed  97.26%  (LightGBM, fe=interactions, by S_CMAES)
+  [CONFIRM] Selected search rank #3 (confirmed 97.47%).
+
+================================================================================
+ STEP 6: POST-SEARCH GENERALIZATION REFIT ON HELD-OUT TEST DATA
+================================================================================
+  Evaluating the selected architecture & hyperparameters at full capacity...
+  [FE] Applying the selected feature engineering strategy: 'interactions'
+  [MODEL] Training 'LightGBM' on 60,000 rows (9,000 of them held back for early stopping)...
+
+  +----------------------------------------------------------------+
+  | EVO-SYNTH FINAL BENCHMARK SUMMARY (accuracy)
+  +----------------------------------------------------------------+
+  | Search CV score (selected)     : 94.33% / confirmed 97.47% (5-fold)
+  | Held-out test score            : 98.67% (60,000 train, 20,000 test)
+  | Optimal Architecture           : LightGBM
+  | Optimal Feature Engineering    : interactions
+  | Inference (measured)           : 0.53 ms / row, 59,336 rows/s in batch, model 3.4 MB
+  +----------------------------------------------------------------+
+  [SELECTION] raw-best configuration refitted: test 69.04% vs selected 98.67%

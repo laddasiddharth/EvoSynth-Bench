@@ -1,0 +1,60 @@
+======================================================================
+ EVOSYNTH: REAL-WORLD BENCHMARK — COVERTYPE DATASET
+ Mode: Full Benchmark | Budget: 500 | Pop: 40
+ Dataset: UCI Forest Covertype (581,012 samples, 54 features, 7 classes) → 10,000 stratified subsample
+======================================================================
+  [DATASET] Loading UCI Forest Covertype (581,012 samples, 54 features, 7 classes)...
+  [DATASET] Search rows: 10,000 (stratified; the 20,000 test rows are held out), 54 features, 7 classes, metric: accuracy
+  [DATASET] Class distribution: {np.int64(0): np.int64(3646), np.int64(1): np.int64(4876), np.int64(2): np.int64(615), np.int64(3): np.int64(47), np.int64(4): np.int64(164), np.int64(5): np.int64(299), np.int64(6): np.int64(353)}
+================================================================================
+================ EVOSYNTH SHARED POPULATION (N=40, budget 500) ================
+================================================================================
+
+================================================================================
+====================== STEP 1: INITIAL POPULATION (N=40) ======================
+================================================================================
+    Evaluated 16/40 (best so far: 81.82%)
+    Evaluated 32/40 (best so far: 82.04%)
+    Evaluated 40/40 (best so far: 82.04%)
+  [OK] Full population evaluated. Best: 82.04% | Budget: 40/500
+
+   Gen    GA  PSO   DE  CMA      Best       Budget
+     1    10   10   10   10    82.34%    80/500 <-- NEW BEST
+     2     9   12    9   10    82.34%   120/500
+     3    11   12    8    9    82.34%   160/500
+     4    11   13    6   10    82.35%   200/500 <-- NEW BEST
+     5    10   15    6    9    82.35%   240/500
+     6    11   14    7    8    82.35%   280/500
+     7    11   14    8    7    82.35%   320/500
+     8    11   11   12    6    82.35%   360/500
+     9    11   11   12    6    82.35%   400/500
+    10    12   11   11    6    82.35%   440/500
+    11    13   10   12    5    82.35%   480/500
+    12     8    4    6    2    82.35%   500/500
+
+  [SHARED] 12 generations in 613.3s; best 82.3500% by S_PSO
+
+  [CONFIRM] Re-scoring the top 5 distinct configurations with 5-fold CV (not counted in the budget)...
+    #1  search  82.35%  ->  confirmed  84.84%  (ExtraTrees, fe=interactions, by S_PSO)
+    #2  search  82.35%  ->  confirmed  84.84%  (ExtraTrees, fe=interactions, by S_PSO)
+    #3  search  82.35%  ->  confirmed  84.84%  (ExtraTrees, fe=interactions, by S_PSO)
+    #4  search  82.35%  ->  confirmed  84.84%  (ExtraTrees, fe=interactions, by S_DE)
+    #5  search  82.35%  ->  confirmed  84.84%  (ExtraTrees, fe=interactions, by S_GA)
+  [CONFIRM] Selected search rank #1 (confirmed 84.84%).
+
+================================================================================
+ STEP 6: POST-SEARCH GENERALIZATION REFIT ON HELD-OUT TEST DATA
+================================================================================
+  Evaluating the selected architecture & hyperparameters at full capacity...
+  [FE] Applying the selected feature engineering strategy: 'interactions'
+  [MODEL] Training 'ExtraTrees' on 60,000 rows...
+
+  +----------------------------------------------------------------+
+  | EVO-SYNTH FINAL BENCHMARK SUMMARY (accuracy)
+  +----------------------------------------------------------------+
+  | Search CV score (selected)     : 82.35% / confirmed 84.84% (5-fold)
+  | Held-out test score            : 93.89% (60,000 train, 20,000 test)
+  | Optimal Architecture           : ExtraTrees
+  | Optimal Feature Engineering    : interactions
+  | Inference (measured)           : 9.57 ms / row, 136,326 rows/s in batch, model 360.8 MB
+  +----------------------------------------------------------------+

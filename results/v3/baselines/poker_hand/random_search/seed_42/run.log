@@ -1,0 +1,66 @@
+
+======================================================================
+ BASELINE: RANDOM SEARCH (500 EVALUATIONS)
+======================================================================
+  [DATASET] Loading Poker Hand, OpenML 1569 (1,025,000 samples, 10 features, 9 classes)...
+  [DATASET] Search rows: 10,000 (stratified; the 20,000 test rows are held out), 10 features, 8 classes, metric: accuracy
+  [DATASET] Class distribution: {np.int64(0): np.int64(5011), np.int64(1): np.int64(4226), np.int64(2): np.int64(476), np.int64(3): np.int64(211), np.int64(4): np.int64(39), np.int64(5): np.int64(20), np.int64(6): np.int64(14), np.int64(7): np.int64(3)}
+  Trial  10/500 | best CV 93.23% | 50.9s
+  Trial  20/500 | best CV 93.23% | 104.5s
+  Trial  30/500 | best CV 93.23% | 193.2s
+  Trial  40/500 | best CV 93.23% | 273.4s
+  Trial  50/500 | best CV 93.23% | 396.0s
+  Trial  60/500 | best CV 93.23% | 475.7s
+  Trial  70/500 | best CV 93.23% | 538.1s
+  Trial  80/500 | best CV 93.23% | 584.9s
+  Trial  90/500 | best CV 93.23% | 642.1s
+  Trial 100/500 | best CV 93.23% | 711.1s
+  Trial 110/500 | best CV 93.23% | 793.3s
+  Trial 120/500 | best CV 93.23% | 841.7s
+  Trial 130/500 | best CV 93.23% | 892.3s
+  Trial 140/500 | best CV 93.23% | 923.2s
+  Trial 150/500 | best CV 93.23% | 968.0s
+  Trial 160/500 | best CV 93.23% | 1035.6s
+  Trial 170/500 | best CV 93.23% | 1077.6s
+  Trial 180/500 | best CV 93.23% | 1126.9s
+  Trial 190/500 | best CV 93.23% | 1164.1s
+  Trial 200/500 | best CV 93.23% | 1277.5s
+  Trial 210/500 | best CV 93.23% | 1359.6s
+  Trial 220/500 | best CV 93.23% | 1404.2s
+  Trial 230/500 | best CV 93.23% | 1497.9s
+  Trial 240/500 | best CV 93.23% | 1536.8s
+  Trial 250/500 | best CV 93.23% | 1567.3s
+  Trial 260/500 | best CV 93.23% | 1614.1s
+  Trial 270/500 | best CV 93.23% | 1626.3s
+  Trial 280/500 | best CV 93.23% | 1649.3s
+  Trial 290/500 | best CV 93.23% | 1677.4s
+  Trial 300/500 | best CV 93.23% | 1722.5s
+  Trial 310/500 | best CV 93.23% | 1746.6s
+  Trial 320/500 | best CV 93.23% | 1795.1s
+  Trial 330/500 | best CV 93.23% | 1848.1s
+  Trial 340/500 | best CV 93.23% | 1899.1s
+  Trial 350/500 | best CV 93.23% | 1919.1s
+  Trial 360/500 | best CV 93.23% | 1952.3s
+  Trial 370/500 | best CV 93.23% | 1974.6s
+  Trial 380/500 | best CV 93.23% | 1999.6s
+  Trial 390/500 | best CV 93.23% | 2014.2s
+  Trial 400/500 | best CV 93.23% | 2031.6s
+  Trial 410/500 | best CV 93.23% | 2069.9s
+  Trial 420/500 | best CV 93.37% | 2103.6s
+  Trial 430/500 | best CV 93.37% | 2132.9s
+  Trial 440/500 | best CV 93.37% | 2164.6s
+  Trial 450/500 | best CV 93.37% | 2196.9s
+  Trial 460/500 | best CV 93.37% | 2215.3s
+  Trial 470/500 | best CV 93.37% | 2231.1s
+  Trial 480/500 | best CV 93.37% | 2255.0s
+  Trial 490/500 | best CV 93.37% | 2276.7s
+  Trial 500/500 | best CV 93.37% | 2309.5s
+
+  [CONFIRM] Re-scoring the top 5 distinct configurations with 5-fold CV (not counted in the budget)...
+    #1  search  93.37%  ->  confirmed  95.21%  (LightGBM, fe=interactions, by RandomSearch)
+    #2  search  93.23%  ->  confirmed  94.97%  (LightGBM, fe=interactions, by RandomSearch)
+    #3  search  93.12%  ->  confirmed  94.32%  (LightGBM, fe=interactions, by RandomSearch)
+    #4  search  93.09%  ->  confirmed  94.16%  (LightGBM, fe=interactions, by RandomSearch)
+    #5  search  93.03%  ->  confirmed  94.27%  (LightGBM, fe=interactions, by RandomSearch)
+  [CONFIRM] Selected search rank #1 (confirmed 95.21%).
+  [RESULT] Random Search test accuracy: 99.30% (LightGBM)

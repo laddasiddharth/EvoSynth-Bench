@@ -1,0 +1,17 @@
+
+======================================================================
+ BASELINE: NEVERGRAD NGOpt (500 EVALUATIONS)
+======================================================================
+  [DATASET] Loading HIGGS, OpenML 23512 (98,050 samples, 28 features, 2 classes)...
+  [DATASET] Search rows: 10,000 (stratified; the 20,000 test rows are held out), 28 features, 2 classes, metric: roc_auc
+  [DATASET] Class distribution: {np.int64(0): np.int64(4714), np.int64(1): np.int64(5286)}
+  NGOpt chose: DiscreteBSOOnePlusOne | best CV 76.94% | 2240.8s
+
+  [CONFIRM] Re-scoring the top 5 distinct configurations with 5-fold CV (not counted in the budget)...
+    #1  search  76.94%  ->  confirmed  77.48%  (XGBoost, fe=none, by ng_ngopt)
+    #2  search  76.94%  ->  confirmed  77.48%  (XGBoost, fe=none, by ng_ngopt)
+    #3  search  76.94%  ->  confirmed  77.48%  (XGBoost, fe=none, by ng_ngopt)
+    #4  search  76.94%  ->  confirmed  77.48%  (XGBoost, fe=none, by ng_ngopt)
+    #5  search  76.94%  ->  confirmed  77.48%  (XGBoost, fe=none, by ng_ngopt)
+  [CONFIRM] Selected search rank #1 (confirmed 77.48%).
+  [RESULT] NGOpt test roc_auc: 79.59% (XGBoost)

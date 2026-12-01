@@ -1,12 +1,17 @@
-# EvoSynth-Bench: Real-World Benchmark Splits for AutoML Meta-Optimizers
+# EvoSynth-Bench: Benchmark Splits and Results for AutoML Meta-Optimizers
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23645119.svg)](https://doi.org/10.5281/zenodo.23645119)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
-[![Dataset Version](https://img.shields.io/badge/Version-v2.1.0-emerald.svg)](VERSION.md)
+[![Dataset Version](https://img.shields.io/badge/Version-v3.0.0-emerald.svg)](VERSION.md)
 
-**EvoSynth-Bench** is the benchmark definition used to evaluate **EvoSynth**, a dynamic
-multi-armed-bandit meta-optimizer that runs GA, PSO, DE and CMA-ES side by side for model
-selection and hyperparameter tuning.
+**EvoSynth-Bench** is the benchmark definition and the run records used to evaluate **EvoSynth**,
+which selects online among evolutionary optimizers (GA, PSO, DE and CMA-ES, with a UCB1 bandit)
+while it tunes hyperparameters.
+
+**Version 3.0** adds the full v3 study ([`results/v3/`](results/v3/), summarised
+[below](#results-v300-the-v3-study)): 12 YAHPO Gym surrogate tasks × 5 seeds × 18 methods,
+the ablations, a pre-registered replication on fresh seeds and the real-data case study, with
+every run's settings, final result and trajectory.
 
 Version 2 defines **eight real-world datasets** (seven tabular classification datasets and
 Fashion-MNIST for neural architecture search) and the **exact rows** every method is searched,
@@ -68,6 +73,52 @@ Applied once to the whole dataset, identically for every method (no labels are u
 - categorical / text columns → integer codes (categories sorted), missing → their own code;
 - missing numeric values → the column median (HIGGS has 1 such row).
 
+## Results (v3.0.0): the v3 study
+
+The full write-up is [`results/v3/REPORT.md`](results/v3/REPORT.md); the decision rules fixed before
+the replication runs are in [`results/v3/DECISION_RULES.md`](results/v3/DECISION_RULES.md).
+
+| Study | Set-up | Runs | Folder |
+| :--- | :--- | ---: | :--- |
+| Benchmark | 12 YAHPO Gym `rbv2` surrogate tasks (6 `super`, 39 dimensions; 3 `xgboost`, 15; 3 `ranger`, 9), seeds 0–4, 500 evaluations, noise σ = 0.36 points; 18 methods | 1,080 | `bench/` |
+| Ablations | 20 one-factor changes of EvoSynth and 2 of Random Search, seeds 0–2, each paired with its default | 828 | `ablation/` |
+| Confirmation | The one promising ablation and the compute claim, re-tested on fresh seeds 5–9 under rules fixed in advance | 360 | `confirm/` |
+| Real data | Covertype, Adult, Poker Hand, HIGGS on the v2 splits; seed 42; 10,000 search rows; 500 evaluations; same refit on the train rows (Covertype and Adult baselines other than NGOpt: the v2.1 runs in `results/smoke_seed42/`) | 30 | `search/`, `baselines/` |
+| Noise calibration | 20 configurations × 5 splits per real dataset, giving the benchmark noise σ | | `calibration/` |
+
+The 18 methods: EvoSynth (default islands, shared population, rank-normalised reward, cost-aware
+reward); GA, PSO, DE and CMA-ES alone; Nevergrad NGOpt, DE, PSO and CMA (typed and array
+parametrization); Optuna TPE; Random Search.
+
+**Main findings** (benchmark score = noise-free test score of the selected configuration; compute =
+the surrogate's training time summed over evaluations; per-task statistics, Wilcoxon over the 12 tasks):
+
+| Measure | Result |
+| :--- | :--- |
+| Accuracy | EvoSynth is level with the best single optimizers (DE, PSO) and significantly better than Optuna TPE, Random Search, GA alone and NGOpt (Holm p 0.017–0.038) |
+| Total compute | Cost-aware EvoSynth uses 0.77× DE's compute at the same score (lower on 11/12 tasks, p = 0.002); replicated on seeds 5–9: 0.73× (10/12, p = 0.034), score −0.06 points (p = 0.11). No consistent difference against PSO alone |
+| Compute and evaluations to target | No significant difference |
+| Wall-clock time (real data, one evaluation thread each) | No win: EvoSynth 7,502 s in total against Optuna 6,754, NGOpt 7,540 and Random Search 8,494 |
+| Real data, held-out test | Within 0.12 points of the best other tuner on every dataset |
+
+> **Correction inside the study.** A first version of the report (1 December 2026) claimed
+> 2.5–4× less compute to a target than DE, from medians pooled over all tasks. Per task, with the
+> expected running time (ERT) of the COCO platform, that does not hold; the report states both.
+
+**Layout.** `<study>/<task or dataset>/<method>/seed_<k>/` holds `manifest.json` (command, full
+settings, package versions, timing), `result.json` (selected configuration, scores, cost),
+`trajectory.csv` or `population.csv` (every evaluation), `events.jsonl` (controller decisions) and
+`run.log`. Each study has a `summary/` folder: tables (`bench_table.md`, `bench_compute.md`,
+`bench_per_task.md`, `bench_tests.md`, `main_table.md`, `bench_ablation.md`), the critical-difference
+diagram and anytime curves. `comparison/` compares v3 with the v2 runs; `pilot/` and `superseded/`
+are kept with notes on why they were replaced. The refitted final models (`model.pkl`, 3.2 GB) are
+not included; each run can be repeated from its manifest.
+
+**Reproducing.** In the [EvoSynth repository](https://github.com/paarthureddy/EvoSynth),
+`python tools/run_experiments.py <plan>` with the plans `v3-main`, `v3-ablation`, `v3-confirm`,
+`v3-confirm-iso`, `v3-real-before` and `v3-real-after`, then `evosynth summary --results-dir results_v3`. The
+surrogates need YAHPO Gym 1.0.2 and its `rbv2` data. Local paths in the records were replaced by `.`.
+
 ## Results (v2.1.0): smoke run, seed 42
 
 EvoSynth, Random Search and Optuna TPE each had 500 evaluations on 10,000 of the search rows
@@ -112,7 +163,8 @@ EvoSynth-Bench/
 │       ├── <dataset>.csv       # row_index, split (test | search | train | search+train)
 │       └── fashion_mnist.csv   # row_index, split (search_train | search_val)
 ├── results/
-│   └── smoke_seed42/           # v2.1.0: summary tables, per-evaluation trajectories, run records
+│   ├── smoke_seed42/           # v2.1.0: summary tables, per-evaluation trajectories, run records
+│   └── v3/                     # v3.0.0: benchmark, ablations, confirmation, real data, REPORT.md
 ├── scripts/
 │   └── load_dataset.py         # downloads a dataset, applies the preprocessing and the splits
 ├── metadata.json               # schema.org metadata
@@ -158,10 +210,10 @@ their own licences; see `data/datasets.csv` and each source page.
 ```bibtex
 @dataset{evosynth_bench_2026,
   author    = {Loya, Kaushal and Ladda, Siddharth and Reddy, Paarthu and Narang, Priyansh and Kharat, Shivam},
-  title     = {EvoSynth-Bench: Real-World Benchmark Splits for AutoML Meta-Optimizers},
+  title     = {EvoSynth-Bench: Benchmark Splits and Results for AutoML Meta-Optimizers},
   year      = {2026},
   publisher = {Zenodo},
-  version   = {v2.1.0},
+  version   = {v3.0.0},
   doi       = {10.5281/zenodo.23645119},
   url       = {https://doi.org/10.5281/zenodo.23645119}
 }

@@ -1,0 +1,60 @@
+======================================================================
+ EVOSYNTH: REAL-WORLD BENCHMARK — ADULT DATASET
+ Mode: Full Benchmark | Budget: 500 | Pop: 40
+ Dataset: Adult (Census Income), OpenML 1590 (48,842 samples, 14 features, 2 classes) → 10,000 stratified subsample
+======================================================================
+  [DATASET] Loading Adult (Census Income), OpenML 1590 (48,842 samples, 14 features, 2 classes)...
+  [DATASET] Search rows: 10,000 (stratified; the 12,000 test rows are held out), 14 features, 2 classes, metric: roc_auc
+  [DATASET] Class distribution: {np.int64(0): np.int64(7607), np.int64(1): np.int64(2393)}
+================================================================================
+================ EVOSYNTH SHARED POPULATION (N=40, budget 500) ================
+================================================================================
+
+================================================================================
+====================== STEP 1: INITIAL POPULATION (N=40) ======================
+================================================================================
+    Evaluated 16/40 (best so far: 91.33%)
+    Evaluated 32/40 (best so far: 91.33%)
+    Evaluated 40/40 (best so far: 91.33%)
+  [OK] Full population evaluated. Best: 91.33% | Budget: 40/500
+
+   Gen    GA  PSO   DE  CMA      Best       Budget
+     1    10   10   10   10    91.42%    80/500 <-- NEW BEST
+     2    11   11    9    9    91.47%   120/500 <-- NEW BEST
+     3    13   11    8    8    91.55%   160/500 <-- NEW BEST
+     4    12   12    7    9    91.55%   200/500
+     5    13   13    6    8    91.55%   240/500
+     6    14   11    6    9    91.59%   280/500 <-- NEW BEST
+     7    12   11    9    8    91.66%   320/500 <-- NEW BEST
+     8    10   11    9   10    91.72%   360/500 <-- NEW BEST
+     9    11   12    9    8    91.72%   400/500
+    10    11   13    8    8    91.72%   440/500
+    11    14   12    7    7    91.76%   480/500 <-- NEW BEST
+    12     7    6    4    3    91.76%   500/500
+
+  [SHARED] 12 generations in 121.3s; best 91.7551% by S_GA
+
+  [CONFIRM] Re-scoring the top 5 distinct configurations with 5-fold CV (not counted in the budget)...
+    #1  search  91.76%  ->  confirmed  91.99%  (XGBoost, fe=none, by S_GA)
+    #2  search  91.74%  ->  confirmed  92.05%  (XGBoost, fe=none, by S_CMAES)
+    #3  search  91.72%  ->  confirmed  91.99%  (XGBoost, fe=none, by S_PSO)
+    #4  search  91.72%  ->  confirmed  92.01%  (XGBoost, fe=none, by S_PSO)
+    #5  search  91.71%  ->  confirmed  92.01%  (XGBoost, fe=none, by S_PSO)
+  [CONFIRM] Selected search rank #2 (confirmed 92.05%).
+
+================================================================================
+ STEP 6: POST-SEARCH GENERALIZATION REFIT ON HELD-OUT TEST DATA
+================================================================================
+  Evaluating the selected architecture & hyperparameters at full capacity...
+  [MODEL] Training 'XGBoost' on 36,000 rows (5,400 of them held back for early stopping)...
+
+  +----------------------------------------------------------------+
+  | EVO-SYNTH FINAL BENCHMARK SUMMARY (roc_auc)
+  +----------------------------------------------------------------+
+  | Search CV score (selected)     : 91.74% / confirmed 92.05% (5-fold)
+  | Held-out test score            : 93.00% (36,000 train, 12,000 test)
+  | Optimal Architecture           : XGBoost
+  | Optimal Feature Engineering    : none
+  | Inference (measured)           : 0.27 ms / row, 3,051,261 rows/s in batch, model 0.5 MB
+  +----------------------------------------------------------------+
+  [SELECTION] raw-best configuration refitted: test 92.96% vs selected 93.00%

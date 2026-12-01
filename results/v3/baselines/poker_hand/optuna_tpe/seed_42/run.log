@@ -1,0 +1,18 @@
+
+======================================================================
+ BASELINE: OPTUNA TPE SAMPLER (500 TRIALS)
+======================================================================
+  [DATASET] Loading Poker Hand, OpenML 1569 (1,025,000 samples, 10 features, 9 classes)...
+  [DATASET] Search rows: 10,000 (stratified; the 20,000 test rows are held out), 10 features, 8 classes, metric: accuracy
+  [DATASET] Class distribution: {np.int64(0): np.int64(5011), np.int64(1): np.int64(4226), np.int64(2): np.int64(476), np.int64(3): np.int64(211), np.int64(4): np.int64(39), np.int64(5): np.int64(20), np.int64(6): np.int64(14), np.int64(7): np.int64(3)}
+  [OPTUNA] Completed trials: 0/500. Running 500 more...
+
+  [CONFIRM] Re-scoring the top 5 distinct configurations with 5-fold CV (not counted in the budget)...
+    #1  search  94.16%  ->  confirmed  96.35%  (XGBoost, fe=interactions, by OptunaTPE)
+    #2  search  94.14%  ->  confirmed  96.33%  (XGBoost, fe=interactions, by OptunaTPE)
+    #3  search  94.12%  ->  confirmed  96.39%  (XGBoost, fe=interactions, by OptunaTPE)
+    #4  search  94.11%  ->  confirmed  96.22%  (XGBoost, fe=interactions, by OptunaTPE)
+    #5  search  94.11%  ->  confirmed  96.28%  (XGBoost, fe=interactions, by OptunaTPE)
+  [CONFIRM] Selected search rank #3 (confirmed 96.39%).
+  [SELECTION] raw-best configuration refitted: test 99.36% vs selected 99.43%
+  [RESULT] Optuna TPE test accuracy: 99.43% (XGBoost)

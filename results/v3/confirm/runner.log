@@ -1,0 +1,14 @@
+2026-12-01 03:13:43  plan 'v3-confirm': 4 jobs
+2026-12-01 03:13:43  [1/4] START bench evosynth [default]: evosynth bench --methods evosynth --tasks super_14,super_300,super_375,super_1475,super_1501,super_40975,xgboost_1480,xgboost_40978,xgboost_40982,ranger_31,ranger_334,ranger_41027 --seeds 5,6,7,8,9 --results-dir .\results_v3\confirm
+2026-12-01 03:14:52  [1/4] OK   bench evosynth [default] in 1.2 min
+2026-12-01 03:14:52  [2/4] START bench evosynth [tier_random]: evosynth bench --methods evosynth --variant tier_random --set engine.tier_split=random --tasks super_14,super_300,super_375,super_1475,super_1501,super_40975,xgboost_1480,xgboost_40978,xgboost_40982,ranger_31,ranger_334,ranger_41027 --seeds 5,6,7,8,9 --results-dir .\results_v3\confirm
+2026-12-01 03:15:54  [2/4] OK   bench evosynth [tier_random] in 1.0 min
+2026-12-01 03:15:54  [3/4] START bench evosynth [cost]: evosynth bench --methods evosynth --variant cost --set bandit.reward=composite_per_cost --tasks super_14,super_300,super_375,super_1475,super_1501,super_40975,xgboost_1480,xgboost_40978,xgboost_40982,ranger_31,ranger_334,ranger_41027 --seeds 5,6,7,8,9 --results-dir .\results_v3\confirm
+2026-12-01 03:17:00  [3/4] OK   bench evosynth [cost] in 1.1 min
+2026-12-01 03:17:00  [4/4] START bench evosynth [cost_tier_random]: evosynth bench --methods evosynth --variant cost_tier_random --set bandit.reward=composite_per_cost --set engine.tier_split=random --tasks super_14,super_300,super_375,super_1475,super_1501,super_40975,xgboost_1480,xgboost_40978,xgboost_40982,ranger_31,ranger_334,ranger_41027 --seeds 5,6,7,8,9 --results-dir .\results_v3\confirm
+2026-12-01 03:18:02  [4/4] OK   bench evosynth [cost_tier_random] in 1.0 min
+2026-12-01 03:18:11  summary built: .\results_v3\confirm\summary
+2026-12-01 21:54:21  plan 'v3-confirm-iso': 1 jobs
+2026-12-01 21:54:21  [1/1] START bench de,pso [default]: evosynth bench --methods de,pso --tasks super_14,super_300,super_375,super_1475,super_1501,super_40975,xgboost_1480,xgboost_40978,xgboost_40982,ranger_31,ranger_334,ranger_41027 --seeds 5,6,7,8,9 --results-dir .\results_v3\confirm
+2026-12-01 21:56:45  [1/1] OK   bench de,pso [default] in 2.4 min
+2026-12-01 21:56:58  summary built: .\results_v3\confirm\summary

@@ -1,0 +1,18 @@
+
+======================================================================
+ BASELINE: NEVERGRAD NGOpt (500 EVALUATIONS)
+======================================================================
+  [DATASET] Loading Poker Hand, OpenML 1569 (1,025,000 samples, 10 features, 9 classes)...
+  [DATASET] Search rows: 10,000 (stratified; the 20,000 test rows are held out), 10 features, 8 classes, metric: accuracy
+  [DATASET] Class distribution: {np.int64(0): np.int64(5011), np.int64(1): np.int64(4226), np.int64(2): np.int64(476), np.int64(3): np.int64(211), np.int64(4): np.int64(39), np.int64(5): np.int64(20), np.int64(6): np.int64(14), np.int64(7): np.int64(3)}
+  NGOpt chose: DiscreteBSOOnePlusOne | best CV 93.14% | 1403.7s
+
+  [CONFIRM] Re-scoring the top 5 distinct configurations with 5-fold CV (not counted in the budget)...
+    #1  search  93.14%  ->  confirmed  94.46%  (LightGBM, fe=interactions, by ng_ngopt)
+    #2  search  93.09%  ->  confirmed  94.44%  (LightGBM, fe=interactions, by ng_ngopt)
+    #3  search  93.08%  ->  confirmed  94.45%  (LightGBM, fe=interactions, by ng_ngopt)
+    #4  search  93.05%  ->  confirmed  94.57%  (LightGBM, fe=interactions, by ng_ngopt)
+    #5  search  93.04%  ->  confirmed  94.39%  (LightGBM, fe=interactions, by ng_ngopt)
+  [CONFIRM] Selected search rank #4 (confirmed 94.57%).
+  [SELECTION] raw-best configuration refitted: test 99.25% vs selected 99.25%
+  [RESULT] NGOpt test accuracy: 99.25% (LightGBM)

@@ -1,0 +1,94 @@
+{"t": 1796051956.989, "type": "step", "data": {"num": 0, "name": "Search Space Definition"}}
+{"t": 1796051956.99, "type": "step", "data": {"num": 1, "name": "Initial Population (N=40)"}}
+{"t": 1796051956.995, "type": "progress", "data": {"evals": 2, "budget": 500}}
+{"t": 1796051957.0, "type": "progress", "data": {"evals": 4, "budget": 500}}
+{"t": 1796051957.005, "type": "progress", "data": {"evals": 6, "budget": 500}}
+{"t": 1796051957.096, "type": "progress", "data": {"evals": 8, "budget": 500}}
+{"t": 1796051957.101, "type": "progress", "data": {"evals": 10, "budget": 500}}
+{"t": 1796051957.125, "type": "progress", "data": {"evals": 12, "budget": 500}}
+{"t": 1796051957.131, "type": "progress", "data": {"evals": 14, "budget": 500}}
+{"t": 1796051957.137, "type": "progress", "data": {"evals": 16, "budget": 500}}
+{"t": 1796051957.142, "type": "progress", "data": {"evals": 18, "budget": 500}}
+{"t": 1796051957.244, "type": "progress", "data": {"evals": 20, "budget": 500}}
+{"t": 1796051957.249, "type": "progress", "data": {"evals": 22, "budget": 500}}
+{"t": 1796051957.254, "type": "progress", "data": {"evals": 24, "budget": 500}}
+{"t": 1796051957.259, "type": "progress", "data": {"evals": 26, "budget": 500}}
+{"t": 1796051957.264, "type": "progress", "data": {"evals": 28, "budget": 500}}
+{"t": 1796051957.268, "type": "progress", "data": {"evals": 30, "budget": 500}}
+{"t": 1796051957.273, "type": "progress", "data": {"evals": 32, "budget": 500}}
+{"t": 1796051957.396, "type": "progress", "data": {"evals": 34, "budget": 500}}
+{"t": 1796051957.4, "type": "progress", "data": {"evals": 36, "budget": 500}}
+{"t": 1796051957.405, "type": "progress", "data": {"evals": 38, "budget": 500}}
+{"t": 1796051957.409, "type": "progress", "data": {"evals": 40, "budget": 500}}
+{"t": 1796051957.409, "type": "step", "data": {"num": 2, "name": "Tier Split (4-Way)"}}
+{"t": 1796051957.41, "type": "tier_state", "data": {"T1": ["GA", "PSO", "DE", "CMAES"], "T2": ["(Reserved)", "(Reserved)"]}}
+{"t": 1796051957.41, "type": "step", "data": {"num": 3, "name": "Tier 1 Competition (5 iters)"}}
+{"t": 1796051957.42, "type": "metric", "data": {"algo": "GA", "accuracy": 96.95651717136825}}
+{"t": 1796051957.538, "type": "metric", "data": {"algo": "PSO", "accuracy": 98.15409984302936}}
+{"t": 1796051957.549, "type": "metric", "data": {"algo": "DE", "accuracy": 35.43896942313337}}
+{"t": 1796051957.549, "type": "metric", "data": {"algo": "DE", "accuracy": 59.1894013367061}}
+{"t": 1796051957.565, "type": "metric", "data": {"algo": "CMAES", "accuracy": 97.53991349491116}}
+{"t": 1796051957.566, "type": "progress", "data": {"evals": 56, "budget": 500}}
+{"t": 1796051957.69, "type": "metric", "data": {"algo": "PSO", "accuracy": 98.6504173567932}}
+{"t": 1796051957.823, "type": "progress", "data": {"evals": 72, "budget": 500}}
+{"t": 1796051957.963, "type": "metric", "data": {"algo": "DE", "accuracy": 60.57854315317539}}
+{"t": 1796051957.964, "type": "metric", "data": {"algo": "DE", "accuracy": 72.3287836423472}}
+{"t": 1796051957.977, "type": "progress", "data": {"evals": 88, "budget": 500}}
+{"t": 1796051957.988, "type": "metric", "data": {"algo": "GA", "accuracy": 98.01993141032821}}
+{"t": 1796051958.12, "type": "progress", "data": {"evals": 104, "budget": 500}}
+{"t": 1796051958.259, "type": "metric", "data": {"algo": "DE", "accuracy": 87.67689683705322}}
+{"t": 1796051958.392, "type": "progress", "data": {"evals": 120, "budget": 500}}
+{"t": 1796051958.392, "type": "step", "data": {"num": 4, "name": "Composite Scoring + Top-2 Promotion"}}
+{"t": 1796051958.393, "type": "composite", "data": {"algo": "T1_GA", "composite": 3.37644330998155, "diversity": 0.048704039227217555}}
+{"t": 1796051958.393, "type": "composite", "data": {"algo": "T1_PSO", "composite": 1.3283189226073309, "diversity": 0.09355495504775653}}
+{"t": 1796051958.393, "type": "composite", "data": {"algo": "T1_DE", "composite": 0.6489259222845334, "diversity": 0.38765771754779893}}
+{"t": 1796051958.393, "type": "composite", "data": {"algo": "T1_CMAES", "composite": 0.15547637277732376, "diversity": 0.3254393624961364}}
+{"t": 1796051958.393, "type": "tier_state", "data": {"T1": ["DE", "CMAES"], "T2": ["GA", "PSO"]}}
+{"t": 1796051958.393, "type": "switch", "data": {"action": "Promotion", "algo": "System", "details": "Promoted ['GA', 'PSO'] to Tier 2"}}
+{"t": 1796051958.394, "type": "step", "data": {"num": 5, "name": "Tier 2 ['GA', 'PSO'] + Tier 1 ['DE', 'CMAES']"}}
+{"t": 1796051958.864, "type": "metric", "data": {"algo": "DE", "accuracy": 90.26907407065355}}
+{"t": 1796051958.864, "type": "metric", "data": {"algo": "DE", "accuracy": 94.52422778702956}}
+{"t": 1796051958.876, "type": "progress", "data": {"evals": 160, "budget": 500}}
+{"t": 1796051959.417, "type": "progress", "data": {"evals": 200, "budget": 500}}
+{"t": 1796051959.595, "type": "metric", "data": {"algo": "GA", "accuracy": 98.58560569585036}}
+{"t": 1796051959.797, "type": "metric", "data": {"algo": "PSO", "accuracy": 98.7794502655658}}
+{"t": 1796051959.968, "type": "progress", "data": {"evals": 240, "budget": 500}}
+{"t": 1796051959.969, "type": "composite", "data": {"algo": "T2_PSO", "composite": 1.3591323442591008, "diversity": 0.11225797440902002}}
+{"t": 1796051959.969, "type": "composite", "data": {"algo": "T1_CMAES", "composite": 1.2938497286253405, "diversity": 0.25252282456264996}}
+{"t": 1796051959.969, "type": "composite", "data": {"algo": "T2_GA", "composite": 0.6847570025119637, "diversity": 0.09295402611950056}}
+{"t": 1796051959.969, "type": "composite", "data": {"algo": "T1_DE", "composite": 0.2661173142598514, "diversity": 0.3311032228405032}}
+{"t": 1796051959.969, "type": "switch", "data": {"action": "Swap", "algo": "CMAES <-> GA", "details": "Demoting T2 algorithm due to low composite score"}}
+{"t": 1796051959.976, "type": "tier_state", "data": {"T1": ["DE", "GA"], "T2": ["PSO", "CMAES"]}}
+{"t": 1796051959.977, "type": "switch", "data": {"action": "Elite Sharing", "algo": "PSO <-> CMAES", "details": "Pairwise exchange of the top 3 between T2 islands"}}
+{"t": 1796051959.977, "type": "step", "data": {"num": 5, "name": "Tier 2 ['PSO', 'CMAES'] + Tier 1 ['DE', 'GA']"}}
+{"t": 1796051960.495, "type": "metric", "data": {"algo": "CMAES", "accuracy": 98.07246161011776}}
+{"t": 1796051960.516, "type": "progress", "data": {"evals": 280, "budget": 500}}
+{"t": 1796051961.078, "type": "metric", "data": {"algo": "CMAES", "accuracy": 98.63006319407947}}
+{"t": 1796051961.097, "type": "progress", "data": {"evals": 320, "budget": 500}}
+{"t": 1796051961.644, "type": "metric", "data": {"algo": "GA", "accuracy": 98.70711796707572}}
+{"t": 1796051961.644, "type": "progress", "data": {"evals": 360, "budget": 500}}
+{"t": 1796051961.646, "type": "composite", "data": {"algo": "T1_DE", "composite": 1.1025799052366723, "diversity": 0.27141271211503204}}
+{"t": 1796051961.646, "type": "composite", "data": {"algo": "T2_PSO", "composite": 0.8839628440125274, "diversity": 0.11943736662253997}}
+{"t": 1796051961.646, "type": "composite", "data": {"algo": "T1_GA", "composite": 0.6320698303469919, "diversity": 0.04290373658221399}}
+{"t": 1796051961.646, "type": "composite", "data": {"algo": "T2_CMAES", "composite": 0.364475296075227, "diversity": 0.27275446358309646}}
+{"t": 1796051961.646, "type": "switch", "data": {"action": "Elite Sharing", "algo": "PSO <-> CMAES", "details": "Pairwise exchange of the top 3 between T2 islands"}}
+{"t": 1796051961.646, "type": "step", "data": {"num": 5, "name": "Tier 2 ['PSO', 'CMAES'] + Tier 1 ['DE', 'GA']"}}
+{"t": 1796051962.345, "type": "metric", "data": {"algo": "DE", "accuracy": 94.5343710090926}}
+{"t": 1796051962.356, "type": "progress", "data": {"evals": 400, "budget": 500}}
+{"t": 1796051962.51, "type": "metric", "data": {"algo": "PSO", "accuracy": 98.84412937296577}}
+{"t": 1796051962.51, "type": "metric", "data": {"algo": "PSO", "accuracy": 98.84805192267585}}
+{"t": 1796051962.816, "type": "progress", "data": {"evals": 440, "budget": 500}}
+{"t": 1796051963.269, "type": "progress", "data": {"evals": 480, "budget": 500}}
+{"t": 1796051963.271, "type": "composite", "data": {"algo": "T2_PSO", "composite": 1.0915454775004714, "diversity": 0.13449369385041232}}
+{"t": 1796051963.271, "type": "composite", "data": {"algo": "T1_DE", "composite": 0.8200582470591288, "diversity": 0.2985585728247618}}
+{"t": 1796051963.271, "type": "composite", "data": {"algo": "T2_CMAES", "composite": 0.4425590620025334, "diversity": 0.28971140149636115}}
+{"t": 1796051963.271, "type": "composite", "data": {"algo": "T1_GA", "composite": 0.23285679047181945, "diversity": 0.055302580324809704}}
+{"t": 1796051963.271, "type": "switch", "data": {"action": "Swap", "algo": "DE <-> CMAES", "details": "Demoting T2 algorithm due to low composite score"}}
+{"t": 1796051963.278, "type": "tier_state", "data": {"T1": ["GA", "CMAES"], "T2": ["PSO", "DE"]}}
+{"t": 1796051963.279, "type": "switch", "data": {"action": "Elite Sharing", "algo": "PSO <-> DE", "details": "Pairwise exchange of the top 3 between T2 islands"}}
+{"t": 1796051963.279, "type": "step", "data": {"num": 5, "name": "Tier 2 ['PSO', 'DE'] + Tier 1 ['GA', 'CMAES']"}}
+{"t": 1796051963.556, "type": "metric", "data": {"algo": "PSO", "accuracy": 99.11646799470633}}
+{"t": 1796051963.566, "type": "metric", "data": {"algo": "DE", "accuracy": 94.72567535758093}}
+{"t": 1796051963.567, "type": "metric", "data": {"algo": "DE", "accuracy": 96.30546824209475}}
+{"t": 1796051963.567, "type": "metric", "data": {"algo": "DE", "accuracy": 98.61778724598538}}
+{"t": 1796051963.573, "type": "step", "data": {"num": 6, "name": "Final Results"}}

@@ -1,0 +1,179 @@
+======================================================================
+ EVOSYNTH: REAL-WORLD BENCHMARK — POKER_HAND DATASET
+ Mode: Full Benchmark | Budget: 500 | Pop: 40
+ Dataset: Poker Hand, OpenML 1569 (1,025,000 samples, 10 features, 9 classes) → 10,000 stratified subsample
+======================================================================
+  [DATASET] Loading Poker Hand, OpenML 1569 (1,025,000 samples, 10 features, 9 classes)...
+  [DATASET] Search rows: 10,000 (stratified; the 20,000 test rows are held out), 10 features, 8 classes, metric: accuracy
+  [DATASET] Class distribution: {np.int64(0): np.int64(5011), np.int64(1): np.int64(4226), np.int64(2): np.int64(476), np.int64(3): np.int64(211), np.int64(4): np.int64(39), np.int64(5): np.int64(20), np.int64(6): np.int64(14), np.int64(7): np.int64(3)}
+================================================================================
+======================= STEP 0: SEARCH SPACE DEFINITION =======================
+================================================================================
+  Hyperparameter Space : 8 dimensions
+  Population Size      : 40
+  Budget               : 500 evals
+  T1 Competition       : 5 iters (4 Algorithms)
+  Tier split           : stratified
+
+================================================================================
+====================== STEP 1: INITIAL POPULATION (N=40) ======================
+================================================================================
+    Evaluated 16/40 (best so far: 92.82%)
+    Evaluated 32/40 (best so far: 92.82%)
+    Evaluated 40/40 (best so far: 93.14%)
+  [OK] Full population evaluated. Best: 93.14% | Budget: 40/500
+
+================================================================================
+========================== STEP 2: TIER SPLIT (4-WAY) ==========================
+================================================================================
+  Split method : stratified
+  Tier 1       : 16 individuals split 4 ways (4 each)
+  Tier 2       : 24 individuals RESERVED for the top 2
+  Checkpoint k : 3 (auto: about 9 Tier 2 iterations, >= 2 checkpoints)
+
+================================================================================
+===================== STEP 3: TIER 1 COMPETITION (5 iters) =====================
+================================================================================
+  Iter        GA       PSO        DE     CMAES    Global   Time       Budget
+  ----  --------  --------  --------  --------  --------  -----  -----------
+     1    92.01%    93.34%    92.73%    69.81%    93.34%  26.8s    56/500 <-- NEW BEST
+     2    92.06%    93.42%    92.93%    91.95%    93.42%  33.6s    72/500 <-- NEW BEST
+     3    92.07%    93.55%    92.93%    92.21%    93.55%  15.6s    88/500 <-- NEW BEST
+     4    92.07%    93.55%    92.93%    92.77%    93.55%  27.5s   104/500
+     5    92.07%    93.55%    92.93%    92.77%    93.55%  36.6s   120/500
+
+================================================================================
+================= STEP 4: COMPOSITE SCORING + TOP-2 PROMOTION =================
+================================================================================
+
+  Algorithm     Best Acc  Diversity  Composite   Bonus  UCB Score
+  ------------ --------- ---------- ---------- ------- ----------
+  T1_CMAES        92.77%      0.272      0.852   0.049      0.901
+  T1_DE           92.93%      0.322      0.536   0.049      0.585
+  T1_PSO          93.55%      0.022      0.297   0.049      0.346
+  T1_GA           92.07%      0.047      0.009   0.049      0.057
+
+  [PROMOTED to Tier 2] : T1_CMAES, T1_DE
+  [RETAINED in Tier 1] : T1_PSO, T1_GA
+
+================================================================================
+============ STEP 5: TIER 2 ['CMAES', 'DE'] + TIER 1 ['PSO', 'GA'] ============
+================================================================================
+  Iter  T2_CMAES     T2_DE    T1_PSO     T1_GA    Global   Time       Budget
+  ----  --------  --------  --------  --------  --------  -----  -----------
+     1    92.77%    92.93%    93.55%    92.12%    93.55%  52.7s   160/500
+     2    92.86%    92.93%    93.55%    92.12%    93.55%  76.6s   200/500
+     3    92.86%    92.93%    93.55%    92.31%    93.55%  107.7s   240/500
+
+  --------------------------------------------------------------------------------
+  ----------------------------- SWITCHING CHECKPOINT -----------------------------
+
+  Algorithm     Best Acc  Diversity  Composite   Bonus  UCB Score
+  ------------ --------- ---------- ---------- ------- ----------
+  T2_CMAES        92.86%      0.303      0.481   0.028      0.509
+  T1_PSO          93.55%      0.040      0.392   0.041      0.433
+  T1_GA           92.31%      0.050      0.388   0.041      0.430
+  T2_DE           92.93%      0.354      0.315   0.028      0.343
+
+  [ELITE SHARE] T2_CMAES <-> T2_DE: exchanging the top 3 (20%) of each island
+  --------------------------------------------------------------------------------
+
+
+================================================================================
+============ STEP 5: TIER 2 ['CMAES', 'DE'] + TIER 1 ['PSO', 'GA'] ============
+================================================================================
+  Iter  T2_CMAES     T2_DE    T1_PSO     T1_GA    Global   Time       Budget
+  ----  --------  --------  --------  --------  --------  -----  -----------
+     4    92.97%    92.99%    93.55%    92.31%    93.55%  115.3s   280/500
+     5    93.06%    92.99%    93.55%    92.31%    93.55%  107.2s   320/500
+     6    93.25%    92.99%    93.55%    92.31%    93.55%  76.8s   360/500
+
+  --------------------------------------------------------------------------------
+  ----------------------------- SWITCHING CHECKPOINT -----------------------------
+
+  Algorithm     Best Acc  Diversity  Composite   Bonus  UCB Score
+  ------------ --------- ---------- ---------- ------- ----------
+  T1_PSO          93.55%      0.044      0.707   0.037      0.744
+  T2_CMAES        93.25%      0.237      0.602   0.023      0.625
+  T2_DE           92.99%      0.366      0.366   0.023      0.388
+  T1_GA           92.31%      0.015      0.073   0.037      0.110
+
+  [SWAP] T1_PSO (UCB 0.744) beats T2_DE (UCB 0.388) by more than the margin 0.10
+
+  [ELITE SHARE] T2_CMAES <-> T2_PSO: exchanging the top 3 (20%) of each island
+  --------------------------------------------------------------------------------
+
+
+================================================================================
+============ STEP 5: TIER 2 ['CMAES', 'PSO'] + TIER 1 ['GA', 'DE'] ============
+================================================================================
+  Iter  T2_CMAES    T2_PSO     T1_GA     T1_DE    Global   Time       Budget
+  ----  --------  --------  --------  --------  --------  -----  -----------
+     7    93.55%    93.62%    92.31%    92.99%    93.62%  73.1s   400/500 <-- NEW BEST
+     8    93.55%    93.62%    92.31%    93.05%    93.62%  103.1s   440/500
+     9    93.75%    94.10%    92.31%    93.05%    94.10%  67.5s   480/500 <-- NEW BEST
+
+  --------------------------------------------------------------------------------
+  ----------------------------- SWITCHING CHECKPOINT -----------------------------
+
+  Algorithm     Best Acc  Diversity  Composite   Bonus  UCB Score
+  ------------ --------- ---------- ---------- ------- ----------
+  T2_PSO          94.10%      0.155      1.082   0.026      1.108
+  T2_CMAES        93.75%      0.241      0.572   0.019      0.592
+  T1_DE           93.05%      0.271      0.517   0.022      0.539
+  T1_GA           92.31%      0.015      0.000   0.033      0.033
+
+  [ELITE SHARE] T2_CMAES <-> T2_PSO: exchanging the top 3 (20%) of each island
+  --------------------------------------------------------------------------------
+
+
+================================================================================
+============ STEP 5: TIER 2 ['CMAES', 'PSO'] + TIER 1 ['GA', 'DE'] ============
+================================================================================
+  Iter  T2_CMAES    T2_PSO     T1_GA     T1_DE    Global   Time       Budget
+  ----  --------  --------  --------  --------  --------  -----  -----------
+
+================================================================================
+================================ FINAL RESULTS ================================
+================================================================================
+  Total Evaluations  : 500
+  Total Time         : 16m 50.9s
+  Winning Algorithm  : T2_PSO
+  Best Accuracy      : 94.1300%
+  Optimal Model Type : LightGBM
+
+  Best Hyperparameters:
+    * colsample_bytree    : 0.9709
+    * fe_strategy         : interactions
+    * learning_rate       : 0.1126
+    * max_depth           : 4
+    * model_type          : LightGBM
+    * n_estimators        : 285
+    * reg_alpha           : 0.0000
+    * subsample           : 0.9099
+================================================================================
+
+  [CONFIRM] Re-scoring the top 5 distinct configurations with 5-fold CV (not counted in the budget)...
+    #1  search  94.13%  ->  confirmed  97.17%  (LightGBM, fe=interactions, by T2_PSO)
+    #2  search  94.10%  ->  confirmed  96.74%  (LightGBM, fe=interactions, by T2_PSO)
+    #3  search  93.90%  ->  confirmed  96.64%  (LightGBM, fe=interactions, by T2_PSO)
+    #4  search  93.89%  ->  confirmed  96.11%  (LightGBM, fe=interactions, by T2_PSO)
+    #5  search  93.81%  ->  confirmed  96.25%  (LightGBM, fe=interactions, by T2_CMAES)
+  [CONFIRM] Selected search rank #1 (confirmed 97.17%).
+
+================================================================================
+ STEP 6: POST-SEARCH GENERALIZATION REFIT ON HELD-OUT TEST DATA
+================================================================================
+  Evaluating the selected architecture & hyperparameters at full capacity...
+  [FE] Applying the selected feature engineering strategy: 'interactions'
+  [MODEL] Training 'LightGBM' on 60,000 rows (9,000 of them held back for early stopping)...
+
+  +----------------------------------------------------------------+
+  | EVO-SYNTH FINAL BENCHMARK SUMMARY (accuracy)
+  +----------------------------------------------------------------+
+  | Search CV score (selected)     : 94.13% / confirmed 97.17% (5-fold)
+  | Held-out test score            : 99.31% (60,000 train, 20,000 test)
+  | Optimal Architecture           : LightGBM
+  | Optimal Feature Engineering    : interactions
+  | Inference (measured)           : 1.50 ms / row, 16,234 rows/s in batch, model 4.0 MB
+  +----------------------------------------------------------------+

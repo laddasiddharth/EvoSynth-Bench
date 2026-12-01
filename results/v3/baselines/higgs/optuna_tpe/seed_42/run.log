@@ -1,0 +1,18 @@
+
+======================================================================
+ BASELINE: OPTUNA TPE SAMPLER (500 TRIALS)
+======================================================================
+  [DATASET] Loading HIGGS, OpenML 23512 (98,050 samples, 28 features, 2 classes)...
+  [DATASET] Search rows: 10,000 (stratified; the 20,000 test rows are held out), 28 features, 2 classes, metric: roc_auc
+  [DATASET] Class distribution: {np.int64(0): np.int64(4714), np.int64(1): np.int64(5286)}
+  [OPTUNA] Completed trials: 0/500. Running 500 more...
+
+  [CONFIRM] Re-scoring the top 5 distinct configurations with 5-fold CV (not counted in the budget)...
+    #1  search  77.02%  ->  confirmed  77.49%  (LightGBM, fe=none, by OptunaTPE)
+    #2  search  77.01%  ->  confirmed  77.51%  (LightGBM, fe=none, by OptunaTPE)
+    #3  search  77.00%  ->  confirmed  77.38%  (LightGBM, fe=none, by OptunaTPE)
+    #4  search  76.99%  ->  confirmed  77.40%  (LightGBM, fe=none, by OptunaTPE)
+    #5  search  76.99%  ->  confirmed  77.48%  (LightGBM, fe=none, by OptunaTPE)
+  [CONFIRM] Selected search rank #2 (confirmed 77.51%).
+  [SELECTION] raw-best configuration refitted: test 79.51% vs selected 79.34%
+  [RESULT] Optuna TPE test roc_auc: 79.34% (LightGBM)

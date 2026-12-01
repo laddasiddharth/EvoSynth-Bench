@@ -1,0 +1,60 @@
+======================================================================
+ EVOSYNTH: REAL-WORLD BENCHMARK — HIGGS DATASET
+ Mode: Full Benchmark | Budget: 500 | Pop: 40
+ Dataset: HIGGS, OpenML 23512 (98,050 samples, 28 features, 2 classes) → 10,000 stratified subsample
+======================================================================
+  [DATASET] Loading HIGGS, OpenML 23512 (98,050 samples, 28 features, 2 classes)...
+  [DATASET] Search rows: 10,000 (stratified; the 20,000 test rows are held out), 28 features, 2 classes, metric: roc_auc
+  [DATASET] Class distribution: {np.int64(0): np.int64(4714), np.int64(1): np.int64(5286)}
+================================================================================
+================ EVOSYNTH SHARED POPULATION (N=40, budget 500) ================
+================================================================================
+
+================================================================================
+====================== STEP 1: INITIAL POPULATION (N=40) ======================
+================================================================================
+    Evaluated 16/40 (best so far: 76.52%)
+    Evaluated 32/40 (best so far: 76.70%)
+    Evaluated 40/40 (best so far: 76.70%)
+  [OK] Full population evaluated. Best: 76.70% | Budget: 40/500
+
+   Gen    GA  PSO   DE  CMA      Best       Budget
+     1    10   10   10   10    76.80%    80/500 <-- NEW BEST
+     2     9   14    9    8    76.80%   120/500
+     3    12   13    8    7    76.80%   160/500
+     4    12   13    8    7    76.88%   200/500 <-- NEW BEST
+     5    11   13    8    8    76.92%   240/500 <-- NEW BEST
+     6     9   13    9    9    76.92%   280/500
+     7     9   15    9    7    76.92%   320/500
+     8    13   13    7    7    76.92%   360/500
+     9    12   10    9    9    76.92%   400/500
+    10    13   10    8    9    76.92%   440/500
+    11    15   10    8    7    76.92%   480/500
+    12     6    8    3    3    76.92%   500/500
+
+  [SHARED] 12 generations in 404.0s; best 76.9182% by S_GA
+
+  [CONFIRM] Re-scoring the top 5 distinct configurations with 5-fold CV (not counted in the budget)...
+    #1  search  76.92%  ->  confirmed  77.39%  (LightGBM, fe=stats, by S_GA)
+    #2  search  76.90%  ->  confirmed  77.47%  (LightGBM, fe=none, by S_PSO)
+    #3  search  76.89%  ->  confirmed  77.44%  (LightGBM, fe=none, by S_DE)
+    #4  search  76.89%  ->  confirmed  77.43%  (LightGBM, fe=stats, by S_GA)
+    #5  search  76.89%  ->  confirmed  77.44%  (LightGBM, fe=stats, by S_PSO)
+  [CONFIRM] Selected search rank #2 (confirmed 77.47%).
+
+================================================================================
+ STEP 6: POST-SEARCH GENERALIZATION REFIT ON HELD-OUT TEST DATA
+================================================================================
+  Evaluating the selected architecture & hyperparameters at full capacity...
+  [MODEL] Training 'LightGBM' on 60,000 rows (9,000 of them held back for early stopping)...
+
+  +----------------------------------------------------------------+
+  | EVO-SYNTH FINAL BENCHMARK SUMMARY (roc_auc)
+  +----------------------------------------------------------------+
+  | Search CV score (selected)     : 76.90% / confirmed 77.47% (5-fold)
+  | Held-out test score            : 79.31% (60,000 train, 20,000 test)
+  | Optimal Architecture           : LightGBM
+  | Optimal Feature Engineering    : none
+  | Inference (measured)           : 0.45 ms / row, 222,050 rows/s in batch, model 1.3 MB
+  +----------------------------------------------------------------+
+  [SELECTION] raw-best configuration refitted: test 79.41% vs selected 79.31%

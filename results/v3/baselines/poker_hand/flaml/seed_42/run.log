@@ -1,0 +1,277 @@
+
+======================================================================
+ BASELINE: FLAML AUTOML (TIME BUDGET 564s)
+======================================================================
+  [DATA] Poker Hand, OpenML 1569 (1,025,000 samples, 10 features, 9 classes): 60,000 train / 20,000 test rows
+[flaml.automl.logger: 12-01 01:45:31] {2484} INFO - task = classification
+[flaml.automl.logger: 12-01 01:45:31] {2495} INFO - Evaluation method: cv
+[flaml.automl.logger: 12-01 01:45:31] {2604} INFO - Minimizing error metric: 1-accuracy
+[flaml.automl.logger: 12-01 01:45:31] {2721} INFO - List of ML learners in AutoML Run: ['lgbm', 'rf', 'extra_tree', 'xgboost']
+[flaml.automl.logger: 12-01 01:45:31] {3026} INFO - iteration 0, current learner lgbm
+[flaml.automl.logger: 12-01 01:45:32] {3161} INFO - Estimated sufficient time budget=2784s. Estimated necessary time budget=3s.
+[flaml.automl.logger: 12-01 01:45:32] {3212} INFO -  at 0.3s,	estimator lgbm's best error=4.9293e-01,	best estimator lgbm's best error=4.9293e-01
+[flaml.automl.logger: 12-01 01:45:32] {3026} INFO - iteration 1, current learner lgbm
+[flaml.automl.logger: 12-01 01:45:32] {3212} INFO -  at 0.6s,	estimator lgbm's best error=4.9293e-01,	best estimator lgbm's best error=4.9293e-01
+[flaml.automl.logger: 12-01 01:45:32] {3026} INFO - iteration 2, current learner lgbm
+[flaml.automl.logger: 12-01 01:45:32] {3212} INFO -  at 0.9s,	estimator lgbm's best error=4.5187e-01,	best estimator lgbm's best error=4.5187e-01
+[flaml.automl.logger: 12-01 01:45:32] {3026} INFO - iteration 3, current learner xgboost
+[flaml.automl.logger: 12-01 01:45:34] {3212} INFO -  at 2.9s,	estimator xgboost's best error=4.9614e-01,	best estimator lgbm's best error=4.5187e-01
+[flaml.automl.logger: 12-01 01:45:34] {3026} INFO - iteration 4, current learner extra_tree
+[flaml.automl.logger: 12-01 01:45:34] {3212} INFO -  at 3.1s,	estimator extra_tree's best error=4.9911e-01,	best estimator lgbm's best error=4.5187e-01
+[flaml.automl.logger: 12-01 01:45:34] {3026} INFO - iteration 5, current learner lgbm
+[flaml.automl.logger: 12-01 01:45:35] {3212} INFO -  at 3.6s,	estimator lgbm's best error=4.3886e-01,	best estimator lgbm's best error=4.3886e-01
+[flaml.automl.logger: 12-01 01:45:35] {3026} INFO - iteration 6, current learner lgbm
+[flaml.automl.logger: 12-01 01:45:35] {3212} INFO -  at 3.9s,	estimator lgbm's best error=4.3886e-01,	best estimator lgbm's best error=4.3886e-01
+[flaml.automl.logger: 12-01 01:45:35] {3026} INFO - iteration 7, current learner lgbm
+[flaml.automl.logger: 12-01 01:45:37] {3212} INFO -  at 5.3s,	estimator lgbm's best error=4.3285e-01,	best estimator lgbm's best error=4.3285e-01
+[flaml.automl.logger: 12-01 01:45:37] {3026} INFO - iteration 8, current learner lgbm
+[flaml.automl.logger: 12-01 01:45:39] {3212} INFO -  at 7.4s,	estimator lgbm's best error=3.4353e-01,	best estimator lgbm's best error=3.4353e-01
+[flaml.automl.logger: 12-01 01:45:39] {3026} INFO - iteration 9, current learner extra_tree
+[flaml.automl.logger: 12-01 01:45:39] {3212} INFO -  at 7.7s,	estimator extra_tree's best error=4.9911e-01,	best estimator lgbm's best error=3.4353e-01
+[flaml.automl.logger: 12-01 01:45:39] {3026} INFO - iteration 10, current learner extra_tree
+[flaml.automl.logger: 12-01 01:45:39] {3212} INFO -  at 8.0s,	estimator extra_tree's best error=4.9856e-01,	best estimator lgbm's best error=3.4353e-01
+[flaml.automl.logger: 12-01 01:45:39] {3026} INFO - iteration 11, current learner rf
+[flaml.automl.logger: 12-01 01:45:40] {3212} INFO -  at 8.3s,	estimator rf's best error=4.9115e-01,	best estimator lgbm's best error=3.4353e-01
+[flaml.automl.logger: 12-01 01:45:40] {3026} INFO - iteration 12, current learner rf
+[flaml.automl.logger: 12-01 01:45:40] {3212} INFO -  at 8.6s,	estimator rf's best error=4.9115e-01,	best estimator lgbm's best error=3.4353e-01
+[flaml.automl.logger: 12-01 01:45:40] {3026} INFO - iteration 13, current learner rf
+[flaml.automl.logger: 12-01 01:45:40] {3212} INFO -  at 8.9s,	estimator rf's best error=4.7394e-01,	best estimator lgbm's best error=3.4353e-01
+[flaml.automl.logger: 12-01 01:45:40] {3026} INFO - iteration 14, current learner rf
+[flaml.automl.logger: 12-01 01:45:41] {3212} INFO -  at 9.3s,	estimator rf's best error=4.7241e-01,	best estimator lgbm's best error=3.4353e-01
+[flaml.automl.logger: 12-01 01:45:41] {3026} INFO - iteration 15, current learner xgboost
+[flaml.automl.logger: 12-01 01:45:41] {3212} INFO -  at 9.5s,	estimator xgboost's best error=4.9614e-01,	best estimator lgbm's best error=3.4353e-01
+[flaml.automl.logger: 12-01 01:45:41] {3026} INFO - iteration 16, current learner lgbm
+[flaml.automl.logger: 12-01 01:45:42] {3212} INFO -  at 10.7s,	estimator lgbm's best error=3.4353e-01,	best estimator lgbm's best error=3.4353e-01
+[flaml.automl.logger: 12-01 01:45:42] {3026} INFO - iteration 17, current learner xgboost
+[flaml.automl.logger: 12-01 01:45:42] {3212} INFO -  at 11.1s,	estimator xgboost's best error=4.8482e-01,	best estimator lgbm's best error=3.4353e-01
+[flaml.automl.logger: 12-01 01:45:42] {3026} INFO - iteration 18, current learner lgbm
+[flaml.automl.logger: 12-01 01:45:45] {3212} INFO -  at 13.3s,	estimator lgbm's best error=2.7826e-01,	best estimator lgbm's best error=2.7826e-01
+[flaml.automl.logger: 12-01 01:45:45] {3026} INFO - iteration 19, current learner lgbm
+[flaml.automl.logger: 12-01 01:45:47] {3212} INFO -  at 15.3s,	estimator lgbm's best error=2.7826e-01,	best estimator lgbm's best error=2.7826e-01
+[flaml.automl.logger: 12-01 01:45:47] {3026} INFO - iteration 20, current learner lgbm
+[flaml.automl.logger: 12-01 01:45:54] {3212} INFO -  at 22.4s,	estimator lgbm's best error=1.4582e-01,	best estimator lgbm's best error=1.4582e-01
+[flaml.automl.logger: 12-01 01:45:54] {3026} INFO - iteration 21, current learner lgbm
+[flaml.automl.logger: 12-01 01:45:56] {3212} INFO -  at 24.4s,	estimator lgbm's best error=1.4582e-01,	best estimator lgbm's best error=1.4582e-01
+[flaml.automl.logger: 12-01 01:45:56] {3026} INFO - iteration 22, current learner lgbm
+[flaml.automl.logger: 12-01 01:45:59] {3212} INFO -  at 28.1s,	estimator lgbm's best error=1.4582e-01,	best estimator lgbm's best error=1.4582e-01
+[flaml.automl.logger: 12-01 01:45:59] {3026} INFO - iteration 23, current learner lgbm
+[flaml.automl.logger: 12-01 01:46:13] {3212} INFO -  at 42.0s,	estimator lgbm's best error=1.4582e-01,	best estimator lgbm's best error=1.4582e-01
+[flaml.automl.logger: 12-01 01:46:13] {3026} INFO - iteration 24, current learner xgboost
+[flaml.automl.logger: 12-01 01:46:14] {3212} INFO -  at 42.4s,	estimator xgboost's best error=4.8482e-01,	best estimator lgbm's best error=1.4582e-01
+[flaml.automl.logger: 12-01 01:46:14] {3026} INFO - iteration 25, current learner xgboost
+[flaml.automl.logger: 12-01 01:46:14] {3212} INFO -  at 42.8s,	estimator xgboost's best error=4.2905e-01,	best estimator lgbm's best error=1.4582e-01
+[flaml.automl.logger: 12-01 01:46:14] {3026} INFO - iteration 26, current learner extra_tree
+[flaml.automl.logger: 12-01 01:46:14] {3212} INFO -  at 43.1s,	estimator extra_tree's best error=4.9753e-01,	best estimator lgbm's best error=1.4582e-01
+[flaml.automl.logger: 12-01 01:46:14] {3026} INFO - iteration 27, current learner xgboost
+[flaml.automl.logger: 12-01 01:46:15] {3212} INFO -  at 43.4s,	estimator xgboost's best error=4.2905e-01,	best estimator lgbm's best error=1.4582e-01
+[flaml.automl.logger: 12-01 01:46:15] {3026} INFO - iteration 28, current learner xgboost
+[flaml.automl.logger: 12-01 01:46:16] {3212} INFO -  at 44.5s,	estimator xgboost's best error=3.5426e-01,	best estimator lgbm's best error=1.4582e-01
+[flaml.automl.logger: 12-01 01:46:16] {3026} INFO - iteration 29, current learner xgboost
+[flaml.automl.logger: 12-01 01:46:18] {3212} INFO -  at 46.6s,	estimator xgboost's best error=3.4971e-01,	best estimator lgbm's best error=1.4582e-01
+[flaml.automl.logger: 12-01 01:46:18] {3026} INFO - iteration 30, current learner lgbm
+[flaml.automl.logger: 12-01 01:47:06] {3212} INFO -  at 94.2s,	estimator lgbm's best error=9.4332e-02,	best estimator lgbm's best error=9.4332e-02
+[flaml.automl.logger: 12-01 01:47:06] {3026} INFO - iteration 31, current learner lgbm
+[flaml.automl.logger: 12-01 01:47:12] {3212} INFO -  at 100.5s,	estimator lgbm's best error=9.3632e-02,	best estimator lgbm's best error=9.3632e-02
+[flaml.automl.logger: 12-01 01:47:12] {3026} INFO - iteration 32, current learner lgbm
+[flaml.automl.logger: 12-01 01:47:13] {3212} INFO -  at 101.5s,	estimator lgbm's best error=9.3632e-02,	best estimator lgbm's best error=9.3632e-02
+[flaml.automl.logger: 12-01 01:47:13] {3026} INFO - iteration 33, current learner lgbm
+[flaml.automl.logger: 12-01 01:48:01] {3212} INFO -  at 149.3s,	estimator lgbm's best error=8.9700e-02,	best estimator lgbm's best error=8.9700e-02
+[flaml.automl.logger: 12-01 01:48:01] {3026} INFO - iteration 34, current learner lgbm
+[flaml.automl.logger: 12-01 01:51:16] {3212} INFO -  at 344.7s,	estimator lgbm's best error=6.0650e-02,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:51:16] {3026} INFO - iteration 35, current learner rf
+[flaml.automl.logger: 12-01 01:51:16] {3212} INFO -  at 345.0s,	estimator rf's best error=4.7241e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:51:16] {3026} INFO - iteration 36, current learner xgboost
+[flaml.automl.logger: 12-01 01:51:17] {3212} INFO -  at 346.1s,	estimator xgboost's best error=3.4971e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:51:17] {3026} INFO - iteration 37, current learner rf
+[flaml.automl.logger: 12-01 01:51:18] {3212} INFO -  at 346.6s,	estimator rf's best error=4.7241e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:51:18] {3026} INFO - iteration 38, current learner extra_tree
+[flaml.automl.logger: 12-01 01:51:18] {3212} INFO -  at 346.9s,	estimator extra_tree's best error=4.9446e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:51:18] {3026} INFO - iteration 39, current learner extra_tree
+[flaml.automl.logger: 12-01 01:51:19] {3212} INFO -  at 347.2s,	estimator extra_tree's best error=4.9446e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:51:19] {3026} INFO - iteration 40, current learner extra_tree
+[flaml.automl.logger: 12-01 01:51:19] {3212} INFO -  at 347.5s,	estimator extra_tree's best error=4.9268e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:51:19] {3026} INFO - iteration 41, current learner xgboost
+[flaml.automl.logger: 12-01 01:51:20] {3212} INFO -  at 348.6s,	estimator xgboost's best error=3.4971e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:51:20] {3026} INFO - iteration 42, current learner lgbm
+[flaml.automl.logger: 12-01 01:52:08] {3212} INFO -  at 396.9s,	estimator lgbm's best error=6.0650e-02,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:52:08] {3026} INFO - iteration 43, current learner xgboost
+[flaml.automl.logger: 12-01 01:52:14] {3212} INFO -  at 402.5s,	estimator xgboost's best error=3.4971e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:52:14] {3026} INFO - iteration 44, current learner xgboost
+[flaml.automl.logger: 12-01 01:52:15] {3212} INFO -  at 403.4s,	estimator xgboost's best error=3.4971e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:52:15] {3026} INFO - iteration 45, current learner extra_tree
+[flaml.automl.logger: 12-01 01:52:15] {3212} INFO -  at 403.7s,	estimator extra_tree's best error=4.8740e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:52:15] {3026} INFO - iteration 46, current learner extra_tree
+[flaml.automl.logger: 12-01 01:52:16] {3212} INFO -  at 404.2s,	estimator extra_tree's best error=4.8685e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:52:16] {3026} INFO - iteration 47, current learner extra_tree
+[flaml.automl.logger: 12-01 01:52:16] {3212} INFO -  at 404.7s,	estimator extra_tree's best error=4.8685e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:52:16] {3026} INFO - iteration 48, current learner rf
+[flaml.automl.logger: 12-01 01:52:16] {3212} INFO -  at 405.0s,	estimator rf's best error=4.6744e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:52:16] {3026} INFO - iteration 49, current learner rf
+[flaml.automl.logger: 12-01 01:52:17] {3212} INFO -  at 405.3s,	estimator rf's best error=4.6276e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:52:17] {3026} INFO - iteration 50, current learner rf
+[flaml.automl.logger: 12-01 01:52:17] {3212} INFO -  at 405.8s,	estimator rf's best error=4.5931e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:52:17] {3026} INFO - iteration 51, current learner rf
+[flaml.automl.logger: 12-01 01:52:18] {3212} INFO -  at 406.5s,	estimator rf's best error=4.5931e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:52:18] {3026} INFO - iteration 52, current learner rf
+[flaml.automl.logger: 12-01 01:52:18] {3212} INFO -  at 406.9s,	estimator rf's best error=4.4566e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:52:18] {3026} INFO - iteration 53, current learner rf
+[flaml.automl.logger: 12-01 01:52:19] {3212} INFO -  at 407.3s,	estimator rf's best error=3.8955e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:52:19] {3026} INFO - iteration 54, current learner rf
+[flaml.automl.logger: 12-01 01:52:19] {3212} INFO -  at 407.7s,	estimator rf's best error=3.8955e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:52:19] {3026} INFO - iteration 55, current learner rf
+[flaml.automl.logger: 12-01 01:52:20] {3212} INFO -  at 408.2s,	estimator rf's best error=3.7581e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:52:20] {3026} INFO - iteration 56, current learner rf
+[flaml.automl.logger: 12-01 01:52:20] {3212} INFO -  at 408.6s,	estimator rf's best error=3.7581e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:52:20] {3026} INFO - iteration 57, current learner rf
+[flaml.automl.logger: 12-01 01:52:21] {3212} INFO -  at 409.2s,	estimator rf's best error=3.7581e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:52:21] {3026} INFO - iteration 58, current learner rf
+[flaml.automl.logger: 12-01 01:52:21] {3212} INFO -  at 409.6s,	estimator rf's best error=3.7581e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:52:21] {3026} INFO - iteration 59, current learner rf
+[flaml.automl.logger: 12-01 01:52:21] {3212} INFO -  at 410.2s,	estimator rf's best error=3.7581e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:52:21] {3026} INFO - iteration 60, current learner rf
+[flaml.automl.logger: 12-01 01:52:22] {3212} INFO -  at 410.6s,	estimator rf's best error=3.7581e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:52:22] {3026} INFO - iteration 61, current learner rf
+[flaml.automl.logger: 12-01 01:52:23] {3212} INFO -  at 411.2s,	estimator rf's best error=3.7581e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:52:23] {3026} INFO - iteration 62, current learner rf
+[flaml.automl.logger: 12-01 01:52:23] {3212} INFO -  at 411.9s,	estimator rf's best error=3.7581e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:52:23] {3026} INFO - iteration 63, current learner rf
+[flaml.automl.logger: 12-01 01:52:24] {3212} INFO -  at 412.7s,	estimator rf's best error=3.5342e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:52:24] {3026} INFO - iteration 64, current learner rf
+[flaml.automl.logger: 12-01 01:52:24] {3212} INFO -  at 413.1s,	estimator rf's best error=3.5342e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:52:24] {3026} INFO - iteration 65, current learner rf
+[flaml.automl.logger: 12-01 01:52:25] {3212} INFO -  at 413.6s,	estimator rf's best error=3.5342e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:52:25] {3026} INFO - iteration 66, current learner rf
+[flaml.automl.logger: 12-01 01:52:26] {3212} INFO -  at 414.6s,	estimator rf's best error=3.5342e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:52:26] {3026} INFO - iteration 67, current learner rf
+[flaml.automl.logger: 12-01 01:52:26] {3212} INFO -  at 415.1s,	estimator rf's best error=3.5342e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:52:26] {3026} INFO - iteration 68, current learner rf
+[flaml.automl.logger: 12-01 01:52:28] {3212} INFO -  at 416.3s,	estimator rf's best error=3.4981e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:52:28] {3026} INFO - iteration 69, current learner rf
+[flaml.automl.logger: 12-01 01:52:28] {3212} INFO -  at 416.9s,	estimator rf's best error=3.4981e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:52:28] {3026} INFO - iteration 70, current learner extra_tree
+[flaml.automl.logger: 12-01 01:52:28] {3212} INFO -  at 417.1s,	estimator extra_tree's best error=4.7432e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:52:28] {3026} INFO - iteration 71, current learner extra_tree
+[flaml.automl.logger: 12-01 01:52:29] {3212} INFO -  at 417.5s,	estimator extra_tree's best error=4.6085e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:52:29] {3026} INFO - iteration 72, current learner extra_tree
+[flaml.automl.logger: 12-01 01:52:29] {3212} INFO -  at 417.8s,	estimator extra_tree's best error=4.6085e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:52:29] {3026} INFO - iteration 73, current learner extra_tree
+[flaml.automl.logger: 12-01 01:52:29] {3212} INFO -  at 418.2s,	estimator extra_tree's best error=4.5477e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:52:29] {3026} INFO - iteration 74, current learner extra_tree
+[flaml.automl.logger: 12-01 01:52:30] {3212} INFO -  at 418.5s,	estimator extra_tree's best error=4.4226e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:52:30] {3026} INFO - iteration 75, current learner extra_tree
+[flaml.automl.logger: 12-01 01:52:30] {3212} INFO -  at 418.8s,	estimator extra_tree's best error=4.4226e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:52:30] {3026} INFO - iteration 76, current learner extra_tree
+[flaml.automl.logger: 12-01 01:52:30] {3212} INFO -  at 419.1s,	estimator extra_tree's best error=4.4226e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:52:30] {3026} INFO - iteration 77, current learner extra_tree
+[flaml.automl.logger: 12-01 01:52:31] {3212} INFO -  at 419.5s,	estimator extra_tree's best error=4.4226e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:52:31] {3026} INFO - iteration 78, current learner extra_tree
+[flaml.automl.logger: 12-01 01:52:31] {3212} INFO -  at 419.8s,	estimator extra_tree's best error=4.4226e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:52:31] {3026} INFO - iteration 79, current learner extra_tree
+[flaml.automl.logger: 12-01 01:52:32] {3212} INFO -  at 420.2s,	estimator extra_tree's best error=4.3020e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:52:32] {3026} INFO - iteration 80, current learner extra_tree
+[flaml.automl.logger: 12-01 01:52:32] {3212} INFO -  at 420.6s,	estimator extra_tree's best error=4.3020e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:52:32] {3026} INFO - iteration 81, current learner extra_tree
+[flaml.automl.logger: 12-01 01:52:32] {3212} INFO -  at 421.2s,	estimator extra_tree's best error=4.2085e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:52:32] {3026} INFO - iteration 82, current learner extra_tree
+[flaml.automl.logger: 12-01 01:52:33] {3212} INFO -  at 421.5s,	estimator extra_tree's best error=4.2085e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:52:33] {3026} INFO - iteration 83, current learner extra_tree
+[flaml.automl.logger: 12-01 01:52:33] {3212} INFO -  at 421.8s,	estimator extra_tree's best error=4.2085e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:52:33] {3026} INFO - iteration 84, current learner extra_tree
+[flaml.automl.logger: 12-01 01:52:34] {3212} INFO -  at 422.5s,	estimator extra_tree's best error=4.1197e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:52:34] {3026} INFO - iteration 85, current learner extra_tree
+[flaml.automl.logger: 12-01 01:52:34] {3212} INFO -  at 423.1s,	estimator extra_tree's best error=3.8132e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:52:34] {3026} INFO - iteration 86, current learner extra_tree
+[flaml.automl.logger: 12-01 01:52:35] {3212} INFO -  at 423.7s,	estimator extra_tree's best error=3.8132e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:52:35] {3026} INFO - iteration 87, current learner extra_tree
+[flaml.automl.logger: 12-01 01:52:35] {3212} INFO -  at 424.1s,	estimator extra_tree's best error=3.8132e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:52:35] {3026} INFO - iteration 88, current learner extra_tree
+[flaml.automl.logger: 12-01 01:52:36] {3212} INFO -  at 424.8s,	estimator extra_tree's best error=3.8132e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:52:36] {3026} INFO - iteration 89, current learner extra_tree
+[flaml.automl.logger: 12-01 01:52:37] {3212} INFO -  at 425.4s,	estimator extra_tree's best error=3.8132e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:52:37] {3026} INFO - iteration 90, current learner extra_tree
+[flaml.automl.logger: 12-01 01:52:37] {3212} INFO -  at 425.8s,	estimator extra_tree's best error=3.8132e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:52:37] {3026} INFO - iteration 91, current learner xgboost
+[flaml.automl.logger: 12-01 01:52:43] {3212} INFO -  at 431.3s,	estimator xgboost's best error=2.3249e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:52:43] {3026} INFO - iteration 92, current learner xgboost
+[flaml.automl.logger: 12-01 01:52:44] {3212} INFO -  at 432.4s,	estimator xgboost's best error=2.3249e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:52:44] {3026} INFO - iteration 93, current learner xgboost
+[flaml.automl.logger: 12-01 01:53:08] {3212} INFO -  at 456.5s,	estimator xgboost's best error=1.8535e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:53:08] {3026} INFO - iteration 94, current learner extra_tree
+[flaml.automl.logger: 12-01 01:53:08] {3212} INFO -  at 457.1s,	estimator extra_tree's best error=3.5416e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:53:08] {3026} INFO - iteration 95, current learner xgboost
+[flaml.automl.logger: 12-01 01:53:22] {3212} INFO -  at 471.0s,	estimator xgboost's best error=1.8535e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:53:22] {3026} INFO - iteration 96, current learner extra_tree
+[flaml.automl.logger: 12-01 01:53:23] {3212} INFO -  at 471.5s,	estimator extra_tree's best error=3.5416e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:53:23] {3026} INFO - iteration 97, current learner extra_tree
+[flaml.automl.logger: 12-01 01:53:23] {3212} INFO -  at 471.9s,	estimator extra_tree's best error=3.5416e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:53:23] {3026} INFO - iteration 98, current learner extra_tree
+[flaml.automl.logger: 12-01 01:53:24] {3212} INFO -  at 472.8s,	estimator extra_tree's best error=3.5416e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:53:24] {3026} INFO - iteration 99, current learner extra_tree
+[flaml.automl.logger: 12-01 01:53:25] {3212} INFO -  at 473.2s,	estimator extra_tree's best error=3.5416e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:53:25] {3026} INFO - iteration 100, current learner xgboost
+[flaml.automl.logger: 12-01 01:54:24] {3212} INFO -  at 532.7s,	estimator xgboost's best error=1.1975e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:54:24] {3026} INFO - iteration 101, current learner extra_tree
+[flaml.automl.logger: 12-01 01:54:25] {3212} INFO -  at 533.3s,	estimator extra_tree's best error=3.5416e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:54:25] {3026} INFO - iteration 102, current learner rf
+[flaml.automl.logger: 12-01 01:54:26] {3212} INFO -  at 535.2s,	estimator rf's best error=3.4981e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:54:26] {3026} INFO - iteration 103, current learner extra_tree
+[flaml.automl.logger: 12-01 01:54:27] {3212} INFO -  at 535.9s,	estimator extra_tree's best error=3.5416e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:54:27] {3026} INFO - iteration 104, current learner extra_tree
+[flaml.automl.logger: 12-01 01:54:28] {3212} INFO -  at 536.4s,	estimator extra_tree's best error=3.5416e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:54:28] {3026} INFO - iteration 105, current learner extra_tree
+[flaml.automl.logger: 12-01 01:54:28] {3212} INFO -  at 537.1s,	estimator extra_tree's best error=3.4499e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:54:28] {3026} INFO - iteration 106, current learner extra_tree
+[flaml.automl.logger: 12-01 01:54:29] {3212} INFO -  at 537.6s,	estimator extra_tree's best error=3.4499e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:54:29] {3026} INFO - iteration 107, current learner extra_tree
+[flaml.automl.logger: 12-01 01:54:30] {3212} INFO -  at 538.5s,	estimator extra_tree's best error=3.4499e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:54:30] {3026} INFO - iteration 108, current learner extra_tree
+[flaml.automl.logger: 12-01 01:54:30] {3212} INFO -  at 538.9s,	estimator extra_tree's best error=3.4499e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:54:30] {3026} INFO - iteration 109, current learner extra_tree
+[flaml.automl.logger: 12-01 01:54:31] {3212} INFO -  at 539.7s,	estimator extra_tree's best error=3.4499e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:54:31] {3026} INFO - iteration 110, current learner rf
+[flaml.automl.logger: 12-01 01:54:33] {3212} INFO -  at 541.6s,	estimator rf's best error=3.4981e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:54:33] {3026} INFO - iteration 111, current learner extra_tree
+[flaml.automl.logger: 12-01 01:54:33] {3212} INFO -  at 542.0s,	estimator extra_tree's best error=3.4499e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:54:33] {3026} INFO - iteration 112, current learner extra_tree
+[flaml.automl.logger: 12-01 01:54:34] {3212} INFO -  at 542.5s,	estimator extra_tree's best error=3.4499e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:54:34] {3026} INFO - iteration 113, current learner extra_tree
+[flaml.automl.logger: 12-01 01:54:35] {3212} INFO -  at 543.4s,	estimator extra_tree's best error=3.4499e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:54:35] {3026} INFO - iteration 114, current learner rf
+[flaml.automl.logger: 12-01 01:54:35] {3212} INFO -  at 544.1s,	estimator rf's best error=3.4981e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:54:35] {3026} INFO - iteration 115, current learner rf
+[flaml.automl.logger: 12-01 01:54:37] {3212} INFO -  at 545.8s,	estimator rf's best error=3.3703e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:54:37] {3026} INFO - iteration 116, current learner extra_tree
+[flaml.automl.logger: 12-01 01:54:37] {3212} INFO -  at 546.2s,	estimator extra_tree's best error=3.4499e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:54:37] {3026} INFO - iteration 117, current learner extra_tree
+[flaml.automl.logger: 12-01 01:54:38] {3212} INFO -  at 547.1s,	estimator extra_tree's best error=3.4499e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:54:38] {3026} INFO - iteration 118, current learner rf
+[flaml.automl.logger: 12-01 01:54:39] {3212} INFO -  at 548.0s,	estimator rf's best error=3.3703e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:54:39] {3026} INFO - iteration 119, current learner extra_tree
+[flaml.automl.logger: 12-01 01:54:40] {3212} INFO -  at 548.8s,	estimator extra_tree's best error=3.4499e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:54:40] {3026} INFO - iteration 120, current learner extra_tree
+[flaml.automl.logger: 12-01 01:54:41] {3212} INFO -  at 549.4s,	estimator extra_tree's best error=3.4499e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:54:41] {3026} INFO - iteration 121, current learner extra_tree
+[flaml.automl.logger: 12-01 01:54:41] {3212} INFO -  at 550.0s,	estimator extra_tree's best error=3.4499e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:54:41] {3026} INFO - iteration 122, current learner extra_tree
+[flaml.automl.logger: 12-01 01:54:42] {3212} INFO -  at 550.5s,	estimator extra_tree's best error=3.4499e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:54:42] {3026} INFO - iteration 123, current learner rf
+[flaml.automl.logger: 12-01 01:54:43] {3212} INFO -  at 551.3s,	estimator rf's best error=3.3703e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:54:43] {3026} INFO - iteration 124, current learner rf
+[flaml.automl.logger: 12-01 01:54:46] {3212} INFO -  at 554.9s,	estimator rf's best error=3.3435e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:54:46] {3026} INFO - iteration 125, current learner rf
+[flaml.automl.logger: 12-01 01:54:48] {3212} INFO -  at 556.8s,	estimator rf's best error=3.3435e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:54:48] {3026} INFO - iteration 126, current learner rf
+[flaml.automl.logger: 12-01 01:54:52] {3212} INFO -  at 560.2s,	estimator rf's best error=3.3435e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:54:52] {3026} INFO - iteration 127, current learner rf
+[flaml.automl.logger: 12-01 01:54:54] {3212} INFO -  at 563.1s,	estimator rf's best error=3.3435e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:54:54] {3026} INFO - iteration 128, current learner extra_tree
+[flaml.automl.logger: 12-01 01:54:55] {3212} INFO -  at 563.5s,	estimator extra_tree's best error=3.4499e-01,	best estimator lgbm's best error=6.0650e-02
+[flaml.automl.logger: 12-01 01:55:34] {3474} INFO - retrain lgbm for 38.9s
+[flaml.automl.logger: 12-01 01:55:34] {3477} INFO - retrained model: LGBMClassifier(colsample_bytree=np.float64(0.9778726268416658),
+               learning_rate=np.float64(0.5138753648083025), max_bin=31,
+               min_child_samples=15, n_estimators=7410, n_jobs=-1,
+               num_leaves=14, reg_alpha=np.float64(0.005153765473505462),
+               reg_lambda=np.float64(3.1065607585715367), verbose=-1)
+[flaml.automl.logger: 12-01 01:55:34] {2751} INFO - fit succeeded
+[flaml.automl.logger: 12-01 01:55:34] {2752} INFO - Time taken to find the best model: 344.74840807914734
+  [RESULT] FLAML test accuracy: 94.96% (lgbm)

@@ -1,0 +1,17 @@
+
+======================================================================
+ BASELINE: NEVERGRAD NGOpt (500 EVALUATIONS)
+======================================================================
+  [DATASET] Loading UCI Forest Covertype (581,012 samples, 54 features, 7 classes)...
+  [DATASET] Search rows: 10,000 (stratified; the 20,000 test rows are held out), 54 features, 7 classes, metric: accuracy
+  [DATASET] Class distribution: {np.int64(0): np.int64(3646), np.int64(1): np.int64(4876), np.int64(2): np.int64(615), np.int64(3): np.int64(47), np.int64(4): np.int64(164), np.int64(5): np.int64(299), np.int64(6): np.int64(353)}
+  NGOpt chose: DiscreteBSOOnePlusOne | best CV 82.10% | 2929.2s
+
+  [CONFIRM] Re-scoring the top 5 distinct configurations with 5-fold CV (not counted in the budget)...
+    #1  search  82.10%  ->  confirmed  84.78%  (ExtraTrees, fe=interactions, by ng_ngopt)
+    #2  search  82.10%  ->  confirmed  84.78%  (ExtraTrees, fe=interactions, by ng_ngopt)
+    #3  search  82.10%  ->  confirmed  84.78%  (ExtraTrees, fe=interactions, by ng_ngopt)
+    #4  search  82.10%  ->  confirmed  84.78%  (ExtraTrees, fe=interactions, by ng_ngopt)
+    #5  search  82.10%  ->  confirmed  84.78%  (ExtraTrees, fe=interactions, by ng_ngopt)
+  [CONFIRM] Selected search rank #1 (confirmed 84.78%).
+  [RESULT] NGOpt test accuracy: 93.95% (ExtraTrees)

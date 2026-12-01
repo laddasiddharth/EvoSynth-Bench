@@ -1,0 +1,12 @@
+2026-11-30 16:51:54  plan 'v3-pilot': 5 jobs
+2026-11-30 16:51:54  [1/5] START bench baselines (10 methods): evosynth bench --methods ga,pso,de,cmaes,ng_ngopt,ng_de,ng_pso,ng_cma,random,optuna_tpe --tasks super_14,super_375,super_40975,xgboost_1493,ranger_334 --seeds 0,1,2 --results-dir .\results_v3\pilot
+2026-11-30 16:56:38  [1/5] OK   bench baselines (10 methods) in 4.7 min
+2026-11-30 16:56:38  [2/5] START bench evosynth [default]: evosynth bench --methods evosynth --tasks super_14,super_375,super_40975,xgboost_1493,ranger_334 --seeds 0,1,2 --results-dir .\results_v3\pilot
+2026-11-30 16:57:07  [2/5] OK   bench evosynth [default] in 0.5 min
+2026-11-30 16:57:07  [3/5] START bench evosynth [shared]: evosynth bench --methods evosynth --variant shared --set engine.population_mode=shared --tasks super_14,super_375,super_40975,xgboost_1493,ranger_334 --seeds 0,1,2 --results-dir .\results_v3\pilot
+2026-11-30 16:57:34  [3/5] OK   bench evosynth [shared] in 0.5 min
+2026-11-30 16:57:34  [4/5] START bench evosynth [rank]: evosynth bench --methods evosynth --variant rank --set composite.normalisation=rank --tasks super_14,super_375,super_40975,xgboost_1493,ranger_334 --seeds 0,1,2 --results-dir .\results_v3\pilot
+2026-11-30 16:58:03  [4/5] OK   bench evosynth [rank] in 0.5 min
+2026-11-30 16:58:03  [5/5] START bench evosynth [cost]: evosynth bench --methods evosynth --variant cost --set bandit.reward=composite_per_cost --tasks super_14,super_375,super_40975,xgboost_1493,ranger_334 --seeds 0,1,2 --results-dir .\results_v3\pilot
+2026-11-30 16:58:32  [5/5] OK   bench evosynth [cost] in 0.5 min
+2026-11-30 16:58:41  summary built: .\results_v3\pilot\summary
